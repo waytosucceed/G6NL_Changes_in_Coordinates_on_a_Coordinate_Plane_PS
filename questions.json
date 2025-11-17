@@ -1,0 +1,206 @@
+{
+  "heading": "Changes in Coordinates on a Coordinate Plane",
+  "topics": [
+    {
+      "heading": "Changes in Coordinates on a Coordinate Plane",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "The following coordinate plane shows the number of books delivered every two days to a library.<br>What pattern do you observe in the number of books delivered every 2 days?",
+    "options": [
+      { "text": "Add 2" },
+      { "text": "Subtract 3" },
+      { "text": "Add 4" },
+      { "text": "Add 3" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 2,
+    "question": "This coordinate plane shows the amount of juice left in a jug after every hour of pouring.<br>What pattern do you observe in the juice amount over time?",
+    "options": [
+      { "text": "Add 2" },
+      { "text": "Subtract 3" },
+      { "text": "Subtract 2" },
+      { "text": "Subtract 1" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 3,
+    "question": "The following coordinate plane displays toys sold each hour at a toy shop.<br>What pattern do you observe in the number of toys sold each hour?",
+    "options": [
+      { "text": "Add 1" },
+      { "text": "Subtract 1" },
+      { "text": "Add 4" },
+      { "text": "Subtract 4" }
+    ],
+    "answer": 2,
+    "image":"./assests/images/question/28.png"
+  },
+  {
+    "questionNo": 4,
+    "question": "This coordinate plane shows the number of lunchboxes sold at a cafeteria over 6 weeks.<br>What rule best describes the pattern in the number of lunchboxes sold over time?",
+    "options": [
+      { "text": "Subtract 4" },
+      { "text": "Add 3" },
+      { "text": "Subtract 3" },
+      { "text": "Multiply by 2" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 5,
+    "question": "The coordinate plane below shows the number of paint cups used for art classes.<br>What pattern do you observe in the number of cups used?",
+    "options": [
+      { "text": "Add 1" },
+      { "text": "Add 2" },
+      { "text": "Multiply by 2" },
+      { "text": "Subtract 1" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/30.png"
+  },
+  {
+    "questionNo": 6,
+    "question": "The coordinate plane shows the temperature change during the 4-hour period at night.<br>What pattern do you observe in the temperature each hour?",
+    "options": [
+      { "text": "Add 2" },
+      { "text": "Subtract 2" },
+      { "text": "Add 1" },
+      { "text": "Subtract 4" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/31.png"
+  },
+  {
+    "questionNo": 7,
+    "question": "The coordinate plane below shows the number of balloons filled by a clown in different hours.<br>What pattern do you observe in the number of balloons filled each hour?",
+    "options": [
+      { "text": "Add 3" },
+      { "text": "Add 2" },
+      { "text": "Multiply by 2" },
+      { "text": "Subtract 2" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/32.png"
+  },
+  {
+    "questionNo": 8,
+    "question": "This coordinate plane shows a gamer’s score after each level in a mobile game.<br>What pattern do you observe in the score?",
+    "options": [
+      { "text": "Subtract 1" },
+      { "text": "Add 3" },
+      { "text": "Subtract 3" },
+      { "text": "Subtract 2" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/33.png"
+  },
+  {
+    "questionNo": 9,
+    "question": "This coordinate plane shows the number of days passed and the number of chocolates left in a box.<br>What rule do these coordinate plane values follow?",
+    "options": [
+      { "text": "Days: subtract 1 <br> Chocolates: add 1" },
+      { "text": "Days: add 1 <br> Chocolates: subtract 2" },
+      { "text": "Days: add 2 <br> Chocolates: subtract 2" },
+      { "text": "Days: multiply by 2 <br> Chocolates: divide by 2" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/34.png"
+  },
+  {
+    "questionNo": 10,
+    "question": "This coordinate plane shows the amount of petrol left in a car over time.<br>What’s the pattern here?",
+    "options": [
+      { "text": "Time: add 1 <br> Petrol: add 2" },
+      { "text": "Time: subtract 1 <br> Petrol: add 2" },
+      { "text": "Time: add 2 <br> Petrol: add 1" },
+      { "text": "Time: add 1 <br> Petrol: subtract 2" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/35.png"
+  },
+  {
+    "questionNo": 11,
+    "question": "The coordinate plane shows the relationship between number of trash bins added and waste level in a park.<br>What pattern do the coordinate plane values follow?",
+    "options": [
+      { "text": "Bins: add 1 <br> Waste: subtract 2" },
+      { "text": "Bins: add 1 <br> Waste: add 2" },
+      { "text": "Bins: subtract 2 <br> Waste: add 2" },
+      { "text": "Bins: add 1 <br> Waste: subtract 1" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/36.png"
+  },
+  {
+    "questionNo": 12,
+    "question": "This coordinate plane shows a pattern between the number of street lights and number of poles installed.<br>What pattern is followed in the coordinate plane?",
+    "options": [
+      { "text": "Lights: add 2 <br> Poles: add 3" },
+      { "text": "Lights: add 4 <br> Poles: add 5" },
+      { "text": "Lights: multiply by 2 <br> Poles: multiply by 3" },
+      { "text": "Lights: add 3 <br> Poles: add 6" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/37.png"
+  },
+  {
+    "questionNo": 13,
+    "question": "This coordinate plane shows the relationship between number of passengers and number of buses used.<br>Which rule best describes how the passengers and buses are changing?",
+    "options": [
+      { "text": "Passengers: add 2 <br> Buses: add 4" },
+      { "text": "Passengers: add 5 <br> Buses: add 5" },
+      { "text": "Passengers: add 3 <br> Buses: add 2" },
+      { "text": "Passengers: multiply by 2 <br> Buses: multiply by 2" }
+    ],
+    "answer": 1,
+    "image":"./assests/images/question/38.png"
+  },
+  {
+    "questionNo": 14,
+    "question": "This coordinate plane shows the number of painters and walls painted.<br>Which option shows how both values are increasing?",
+    "options": [
+      { "text": "Painters: add 1 <br> Walls: add 2" },
+      { "text": "Painters: add 2 <br> Walls: add 1" },
+      { "text": "Painters: multiply by 2 <br> Walls: multiply by 4" },
+      { "text": "Painters: add 2 <br> Walls: add 4" }
+    ],
+    "answer": 0,
+    "image":"./assests/images/question/39.png"
+  },
+  {
+    "questionNo": 15,
+    "question": "The coordinate plane below shows the relationship between the number of teachers and the number of books distributed.<br>What is the relationship between the number of teachers and books?",
+    "options": [
+      { "text": "Books = Teachers – 5" },
+      { "text": "Books = Teachers ÷ 2" },
+      { "text": "Books = Teachers × 2" },
+      { "text": "Books = Teachers + 5" }
+    ],
+    "answer": 3,
+    "image":"./assests/images/question/40.png"
+  },
+  {
+    "questionNo": 16,
+    "question": "The coordinate plane below shows the relationship between the number of kids and the number of toys collected.<br>What is the relationship between the number of kids and toys?<br>(For Operations Press: +, -, x, /)<br>y = x ______ ______ <br>Hence the number of toys collected by 17 kids is ______.",
+    "input": ["","",""],
+    "answer": ["+","2","19"],
+    "image":"./assests/images/question/41.png"
+  },
+  {
+    "questionNo": 17,
+    "question": "The coordinate plane below shows the relationship between the number of workers and the boxes packed.<br>What is the relationship between workers and boxes packed?<br>(For Operations Press: +, -, x, /)<br>y = x ______ ______ <br>Hence the number of boxes packed if there are 13 workers is ______.",
+    "input": ["","",""],
+    "answer": ["x","2","26"],
+    "image":"./assests/images/question/42.png"
+  }
+]
+
+
+    }
+  ]
+}
